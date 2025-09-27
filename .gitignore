@@ -1,0 +1,3 @@
+models/**/_tmp/
+models/**/checkpoints.zip
+models/**/onnx/
