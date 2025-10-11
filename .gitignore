@@ -34,9 +34,11 @@ Thumbs.db
 
 # Data folders (avoid uploading large data)
 data/raw/*
+!data/raw/.keep
 data/interim/*
+!data/interim/.keep
 data/processed/*
-data/external/*
+!data/processed/.keep
 
 
 models/
