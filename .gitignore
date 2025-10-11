@@ -2,3 +2,56 @@
 **/__pycache__/
 **/.DS_Store
 **/Thumbs.db
+
+# =======================================
+# Python / Jupyter / PyCharm project ignores
+# =======================================
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+env/
+*.env
+
+# PyCharm & VS Code settings
+.idea/
+.vscode/
+
+# OS system files
+.DS_Store
+Thumbs.db
+
+# =======================================
+# Project-specific ignores
+# =======================================
+
+# Data folders (avoid uploading large data)
+data/raw/*
+data/interim/*
+data/processed/*
+data/external/*
+
+
+models/
+runs/
+
+# Temporary or export files
+*.zip
+*.csv
+*.xlsx
+*.log
+*.tmp
+
+# =======================================
+# Keep essential manifests and configs
+# =======================================
+!data/manifests/
+!requirements.txt
+!README.md
