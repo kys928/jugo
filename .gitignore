@@ -39,6 +39,7 @@ data/interim/*
 !data/interim/.keep
 data/processed/*
 !data/processed/.keep
+data/labels/* 
 
 
 models/
