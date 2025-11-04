@@ -1,0 +1,170 @@
+/* === GENERAL LAYOUT === */
+.homepage-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f8f9fc;
+  font-family: "Inter", sans-serif;
+}
+
+/* === HEADER === */
+.header {
+  padding: 1.5rem 3rem 1rem 3rem;
+  background-color: #fff;
+  border-bottom: 2px solid #e5e5e5;
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+  gap: 1rem;
+}
+
+.header-left .logo {
+  height: 100px;
+  width: auto;
+  object-fit: contain;
+}
+
+.header-right h1 {
+  font-size: 1.9rem;
+  color: #003399;
+  font-weight: 700;
+  text-align: right;
+  margin: 0;
+}
+
+.rule-box {
+  background-color: #f1f6ff;
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+  border: 1px solid #e0e8ff;
+}
+
+.rule-box p {
+  color: #1c1c1c;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+/* === MAIN BODY === */
+.homepage-container {
+  display: flex;
+  flex-direction: row; /* ✅ Always side by side unless small screen */
+  justify-content: space-between;
+  align-items: flex-start;
+  flex: 1;
+  padding: 2rem 3rem;
+  gap: 2rem;
+}
+
+/* LEFT SECTION */
+.left-section {
+  flex: 1 1 40%;
+  min-width: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  background-color: #ffffff;
+  border-right: 2px solid #e5e5e5;
+  padding-right: 2rem;
+  box-sizing: border-box;
+}
+
+/* RIGHT SECTION */
+.right-section {
+  flex: 1 1 55%;
+  min-width: 400px;
+  background-color: #ffffff;
+  padding-left: 2rem;
+  box-sizing: border-box;
+}
+
+/* ============================= */
+/* === RESPONSIVE DESIGN === */
+/* ============================= */
+
+/* Medium screens (tablets, laptops <1200px) */
+@media (max-width: 1200px) {
+  .header {
+    padding: 1.5rem 2rem;
+  }
+
+  .header-right h1 {
+    font-size: 1.7rem;
+  }
+
+  .homepage-container {
+    padding: 1.5rem 2rem;
+    gap: 1.5rem;
+  }
+
+  .left-section {
+    flex: 1 1 45%;
+    min-width: 280px;
+    padding-right: 1rem;
+  }
+
+  .right-section {
+    flex: 1 1 50%;
+    padding-left: 1rem;
+  }
+}
+
+/* Small screens (phones <600px) */
+@media (max-width: 600px) {
+  .header {
+    padding: 1rem 1.2rem;
+  }
+
+  .header-top {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .header-left .logo {
+    height: 80px;
+  }
+
+  .header-right h1 {
+    font-size: 1.4rem;
+    text-align: center;
+  }
+
+  .rule-box {
+    font-size: 0.9rem;
+    padding: 0.8rem 1rem;
+  }
+
+  /* ✅ Stack vertically only on phones */
+  .homepage-container {
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .left-section,
+  .right-section {
+    flex: 1 1 100%;
+    width: 100%;
+    border: none;
+    padding: 0;
+  }
+
+  .left-section {
+    border-bottom: 2px solid #e5e5e5;
+    padding-bottom: 1.5rem;
+  }
+
+  .upload-panel {
+    max-width: 100%;
+  }
+
+  .tabs-section {
+    width: 100%;
+  }
+}
