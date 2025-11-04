@@ -20,7 +20,6 @@ STACK_X_OVERLAP_MIN = 0.35
 TOP_BAND_FRAC = 0.40
 MIN_WIDTH_FRAC = 0.30
 
-USE_ROI_TOP_FRACTION = 0.55
 MAX_WORKING_WIDTH = 1600
 
 
@@ -70,10 +69,7 @@ def get_word_polys_fast(image_path: Path):
     else:
         img_small = img_rgb.copy()
 
-    roi_img, (x_off, y_off), _ = top_roi_crop(img_small, USE_ROI_TOP_FRACTION)
-    h2, w2 = roi_img.shape[:2]
-
-    result = ocr.predict(roi_img)
+    result = ocr.predict(img_small)
     polys = []
     if result and isinstance(result, list) and len(result) > 0:
         first = result[0]
