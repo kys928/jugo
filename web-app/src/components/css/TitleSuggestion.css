@@ -1,0 +1,106 @@
+.title-suggestion {
+  background: #f9fafc;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 1rem;
+  min-height: 300px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* When no image yet */
+.title-suggestion p {
+  color: #465266;
+  margin: 0;
+}
+
+/* Generic card for a suggested title (if you render a list later) */
+.suggestion-card {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  background: #fff;
+  border: 1px solid #e6eaf2;
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.suggestion-text {
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* Optional metadata row (confidence, length, etc.) */
+.suggestion-meta {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-top: 0.25rem;
+}
+
+/* Small badge (e.g., “High confidence”) */
+.badge {
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  background: #f1f6ff;
+  color: #003399;
+  border: 1px solid #e0e8ff;
+}
+
+/* Actions (copy/apply) */
+.suggestion-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.btn-copy,
+.btn-apply {
+  border-radius: 8px;
+  padding: 0.45rem 0.7rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+/* Secondary button */
+.btn-copy {
+  background: #fff;
+  color: #003399;
+  border-color: #e0e8ff;
+}
+
+.btn-copy:hover {
+  background: #f1f6ff;
+}
+
+/* Primary button */
+.btn-apply {
+  background: #f28c28;
+  color: #fff;
+  border: none;
+}
+
+.btn-apply:hover {
+  background: #d97700;
+}
+
+/* Mobile tweaks */
+@media (max-width: 600px) {
+  .title-suggestion {
+    padding: 0.75rem;
+    min-height: 240px;
+  }
+
+  .suggestion-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .suggestion-actions {
+    justify-content: flex-end;
+  }
+}

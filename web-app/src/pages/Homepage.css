@@ -4,7 +4,7 @@
   flex-direction: column;
   min-height: 100vh;
   background-color: #f8f9fc;
-  font-family: "Inter", sans-serif;
+  font-family: "Lato", sans-serif;
 }
 
 /* === HEADER === */
@@ -30,8 +30,8 @@
 }
 
 .header-right h1 {
-  font-size: 1.9rem;
-  color: #003399;
+  font-size: 2.5rem;
+  color: #16345f;
   font-weight: 700;
   text-align: right;
   margin: 0;
@@ -47,18 +47,19 @@
 .rule-box p {
   color: #1c1c1c;
   line-height: 1.5;
-  font-size: 0.95rem;
+  font-size: 1rem;
 }
 
 /* === MAIN BODY === */
 .homepage-container {
   display: flex;
-  flex-direction: row; /* ✅ Always side by side unless small screen */
+  flex-direction: row; 
   justify-content: space-between;
   align-items: flex-start;
   flex: 1;
   padding: 2rem 3rem;
   gap: 2rem;
+  background-color: rgba(22, 52, 95, 0.1);
 }
 
 /* LEFT SECTION */
@@ -70,9 +71,10 @@
   align-items: start;
   background-color: #ffffff;
   border-right: 2px solid #e5e5e5;
-  padding-right: 2rem;
+  padding: 1rem 1rem 1rem 1rem;
   box-sizing: border-box;
 }
+
 
 /* RIGHT SECTION */
 .right-section {
@@ -82,10 +84,6 @@
   padding-left: 2rem;
   box-sizing: border-box;
 }
-
-/* ============================= */
-/* === RESPONSIVE DESIGN === */
-/* ============================= */
 
 /* Medium screens (tablets, laptops <1200px) */
 @media (max-width: 1200px) {
@@ -140,7 +138,6 @@
     padding: 0.8rem 1rem;
   }
 
-  /* ✅ Stack vertically only on phones */
   .homepage-container {
     flex-direction: column;
     padding: 1rem;
@@ -166,5 +163,11 @@
 
   .tabs-section {
     width: 100%;
+  }
+}
+
+@media (max-width: 900px) {
+  .left-section {
+    padding: 1.5rem; /* reset to normal */
   }
 }

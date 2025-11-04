@@ -2,8 +2,12 @@
   display: flex;
   flex-direction: column;
   height: 100%;
+  width: 96%;
+  margin-top: 3rem;
+  margin-bottom: 3rem;
 }
 
+/* Tabs header (buttons) */
 .tabs-header {
   display: flex;
   gap: 1rem;
@@ -21,16 +25,24 @@
   transition: background-color 0.3s ease;
 }
 
+.tabs-header button.active {
+  background-color: #eb6209;
+  color: white;
+  outline: none;
+}
+
 .tabs-header button:hover {
   background-color: #f28c28;
   color: white;
 }
 
-.tabs-header button.active {
-  background-color: #f28c28;
-  color: white;
+.tabs-header button:focus,
+.tabs-header button:active {
+  outline: none;
+  box-shadow: none;
 }
 
+/* Tabs content area */
 .tabs-content {
   flex: 1;
   background-color: #f9fafc;
@@ -38,4 +50,34 @@
   border-radius: 10px;
   border: 1px solid #eee;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+
+  min-height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: stretch;
+}
+
+/* Content inside each tab scrolls if needed */
+.tabs-content > div {
+  flex: 1;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #d0d0d0 transparent;
+}
+
+.tabs-content > div::-webkit-scrollbar {
+  width: 6px;
+}
+
+.tabs-content > div::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+  border-radius: 3px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .tabs-content {
+    min-height: 320px;
+    padding: 1rem;
+  }
 }
