@@ -1,0 +1,8 @@
+path: ../../data/yolo_titles_all
+
+train: train/images
+val:   val/images
+test:  test/images
+
+names:
+  0: title

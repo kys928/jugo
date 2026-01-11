@@ -21,3 +21,14 @@
 | unit_gt | The measurement unit associated with the title’s data.                                                                           | string        |
 | when_gt | Represents the “When” component - the time period.                                                                                              | string        |
 | scenario_gt | Represents the “Scenario” component — indicates whether the data refers to actuals, plan, forecast or other scenario variations. | string        |
+
+## Crops data dictionary
+| Column       | Type    | Description                                                                                      |
+| ------------ | ------- | ------------------------------------------------------------------------------------------------ |
+| `split`      | String  | Dataset split the sample belongs to (e.g. train, validation, test).                              |
+| `image_path` | String  | File path to the dashboard/title image used in the pipeline.                                     |
+| `width`      | Integer | Image width in pixels.                                                                           |
+| `height`     | Integer | Image height in pixels.                                                                          |
+| `area`       | Integer | Image area in square pixels, typically `width * height`.                                         |
+| `file_size`  | Integer | Size of the image file on disk (usually in bytes).                                               |
+| `compliance` | Integer | IBCS compliance label, e.g. `1 = compliant`, `0 = non-compliant` (binary classification target). |
