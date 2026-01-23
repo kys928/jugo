@@ -1,3 +1,74 @@
-models/**/_tmp/
-models/**/checkpoints.zip
-models/**/onnx/
+**/.ipynb_checkpoints/
+**/__pycache__/
+**/.DS_Store
+**/Thumbs.db
+
+# =======================================
+# Python / Jupyter / PyCharm project ignores
+# =======================================
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+env/
+*.env
+
+# PyCharm & VS Code settings
+.idea/
+.vscode/
+
+# OS system files
+.DS_Store
+Thumbs.db
+
+# =======================================
+# Project-specific ignores
+# =======================================
+
+# Data folders (avoid uploading large data)
+data/raw/*
+!data/raw/.keep
+data/interim/*
+!data/interim/.keep
+data/processed/*
+!data/processed/.keep
+data/labels/* 
+
+# --- no LLM stuff ---
+notebooks/llm/
+notebooks/llm/**
+
+# --- no datasets / crops ---
+data/yolo_crops/
+data/yolo_titles_all/
+data/yolo_titles_phase1/
+data/yolo_titles_phase2/
+data/data/
+
+# --- ignore training outputs (optional but usually yes) ---
+runs/
+
+
+models/
+runs/
+
+# Temporary or export files
+*.zip
+*.csv
+*.xlsx
+*.log
+*.tmp
+
+# =======================================
+# Keep essential manifests and configs
+# =======================================
+!data/manifests/
+!requirements.txt
+!README.md
